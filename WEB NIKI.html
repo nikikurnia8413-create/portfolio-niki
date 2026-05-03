@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Niki</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            background: #ffc0cb;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+            color: #fff;
+        }
+
+        .menu a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+        }
+
+        .menu a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero */
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, #ffc0cb, #fff);
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #d63384;
+        }
+
+        .hero p {
+            margin-top: 10px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background: #ff69b4;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #d63384;
+        }
+
+        /* Section */
+        section {
+            padding: 60px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #d63384;
+            margin-bottom: 20px;
+        }
+
+        /* Card */
+        .card {
+            background: #fff0f5;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 10px;
+            display: inline-block;
+            width: 250px;
+        }
+
+        /* Footer */
+        footer {
+            background: #ffc0cb;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Niki Portfolio</div>
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#skill">Skill</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero" id="home">
+        <div>
+            <h1>Halo, Saya Niki</h1>
+            <p>IT HELPDESK | Pramugari KAI</p>
+            <button class="btn">Lihat Portfolio</button>
+        </div>
+    </div>
+
+    <!-- Tentang -->
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <p>
+            Saya memiliki latar belakang di bidang IT dengan kemampuan teknis
+            seperti pemrograman dan analisis sistem. Selain itu, saya juga memiliki
+            ketertarikan besar di bidang pelayanan publik dan transportasi,
+            khususnya sebagai Pramugari KAI.
+        </p>
+    </section>
+
+    <!-- Skill -->
+    <section id="skill">
+        <h2>Keahlian</h2>
+        <div class="card">💻 HTML & CSS</div>
+        <div class="card">🧠 Problem Solving</div>
+        <div class="card">🤝 Komunikasi</div>
+        <div class="card">😊 Pelayanan Pelanggan</div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+        <h2>Kontak</h2>
+        <p>Email: nikikurnia8413@gmail.com</p>
+        <p>WhatsApp: 085772420051</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Niki Portfolio</p>
+    </footer>
+
+</body>
+</html>
